@@ -29,13 +29,13 @@ in
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-settings";
-  version = "1.12.0-unstable-2026-11-24";
+  version = "1.12.0-unstable-2026-12-01";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-settings";
-    rev = "33991c179a75e736b43488c6fc67af7604b5a3fa";
-    hash = "sha256-Jzm/TNX+zmX0+iYclDWtMSUoOQLhMbEObn969I45xRM=";
+    rev = "ed6764870c640b4753538ede5c9547f8deae24ca";
+    hash = "sha256-Fr28uEuu1OuL96QVcZhZ8mPyJ3w0VqRMZbMapY9aIUw=";
   };
 
   cargoHash = "sha256-mLCI1n34nwshhXqMn3ui3+LIEG3r1LPBsOcicbi44BU=";
