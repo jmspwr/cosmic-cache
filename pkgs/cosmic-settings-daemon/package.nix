@@ -16,13 +16,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-settings-daemon";
-  version = "1.12.0-unstable-2026-11-24";
+  version = "1.12.0-unstable-2026-12-02";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-settings-daemon";
-    rev = "03ea96f3fa0e118491b9186a9a2df94cb6cadbee";
-    hash = "sha256-IrP6Rrmkw3bO3RoQVoFczjhU4X1r/3O9LuuPCitS3f4=";
+    rev = "19b26d76abf26bb7c27dfc9ebb466498e93bc9ea";
+    hash = "sha256-o0LzFKYj9WbOwaiS4YjxG0Fb7iy5+bJ55fxzN30wVBY=";
   };
 
   cargoHash = "sha256-RGrUAP1f5nOBAa67qZF+OPBFJOCHGJB5dFhNYcE7QFY=";
