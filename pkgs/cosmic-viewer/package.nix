@@ -13,15 +13,15 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-viewer";
-  version = "1.12.0-unstable-2026-12-03";
+  version = "1.12.0-unstable-2026-12-04";
 
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-viewer";
-    rev = "ba6adb17fe3065018df21e38aa1fb6aafb8df287";
-    hash = "sha256-PjZuswamzgfEZ43FxadnoxTqmITn9RU7VfNhPFezhiE=";
+    rev = "5343598457dc3610e73740e6518f5eabe6faee5f";
+    hash = "sha256-qbnjWkq/hzsqXgjpTFCcOEjBkqxyGSM3Ra0i/U3d0zA=";
   };
 
   cargoHash = "sha256-02R7FvxD0D/Brq5q72pguEszw1CcQxXrpB4C/dHWs2Y=";
