@@ -3,12 +3,14 @@
   fetchFromGitHub,
   rustPlatform,
   libcosmicAppHook,
+  aws-lc,
   flatpak,
   glib,
   just,
   openssl,
   pkg-config,
   stdenv,
+  zstd,
   nix-update-script,
 }:
 
@@ -33,7 +35,9 @@ rustPlatform.buildRustPackage {
   buildInputs = [
     glib
     flatpak
+    aws-lc
     openssl
+    zstd
   ];
 
   dontUseJustBuild = true;

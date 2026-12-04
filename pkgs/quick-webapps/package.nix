@@ -42,14 +42,14 @@ rustPlatform.buildRustPackage rec {
 
   justFlags = [
     "--set"
-    "base-dir"
+    "BASE_DIR"
     (placeholder "out")
     "--set"
-    "bin-src"
-    "target/${stdenv.hostPlatform.rust.cargoShortTarget}/release/dev-heppen-webapps"
+    "DATA_DIR"
+    "${placeholder "out"}/share/dev.heppen.webapps"
     "--set"
-    "webview-src"
-    "target/${stdenv.hostPlatform.rust.cargoShortTarget}/release/dev-heppen-webapps-webview"
+    "BIN_SRC"
+    "target/${stdenv.hostPlatform.rust.cargoShortTarget}/release/webapps"
   ];
 
   env.VERGEN_GIT_SHA = src.rev;
@@ -64,6 +64,6 @@ rustPlatform.buildRustPackage rec {
       # lilyinstarlight
     ];
     platforms = lib.platforms.linux;
-    mainProgram = "quick-webapps";
+    mainProgram = "dev.heppen.webapps";
   };
 }

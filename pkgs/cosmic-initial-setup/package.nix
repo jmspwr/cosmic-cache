@@ -3,10 +3,12 @@
   fetchFromGitHub,
   rustPlatform,
   libcosmicAppHook,
+  aws-lc,
   libinput,
   pkg-config,
   udev,
   openssl,
+  zstd,
   nix-update-script,
 }:
 
@@ -32,9 +34,11 @@ rustPlatform.buildRustPackage {
     pkg-config
   ];
   buildInputs = [
+    aws-lc
     openssl
     libinput
     udev
+    zstd
   ];
 
   passthru.updateScript = nix-update-script {

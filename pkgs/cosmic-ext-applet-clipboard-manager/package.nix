@@ -4,6 +4,7 @@
   libcosmicAppHook,
   rustPlatform,
   just,
+  sqlite,
   stdenv,
   nix-update-script,
 }:
@@ -25,6 +26,7 @@ rustPlatform.buildRustPackage (self: {
     libcosmicAppHook
     just
   ];
+  buildInputs = [ sqlite ];
 
   dontUseJustBuild = true;
   dontUseJustCheck = true;

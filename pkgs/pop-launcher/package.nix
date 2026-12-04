@@ -2,6 +2,7 @@
   lib,
   fetchFromGitHub,
   rustPlatform,
+  aws-lc,
   bash,
   fd,
   just,
@@ -32,6 +33,7 @@ rustPlatform.buildRustPackage {
   buildInputs = [
     bash
     libxkbcommon
+    aws-lc
   ];
 
   cargoBuildFlags = [

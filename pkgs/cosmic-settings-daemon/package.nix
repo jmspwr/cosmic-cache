@@ -2,6 +2,7 @@
   lib,
   fetchFromGitHub,
   rustPlatform,
+  aws-lc,
   geoclue2-with-demo-agent,
   libinput,
   libxkbcommon,
@@ -11,18 +12,19 @@
   pipewire,
   udev,
   wayland,
+  zstd,
   nix-update-script,
 }:
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-settings-daemon";
-  version = "1.12.0-unstable-2026-12-02";
+  version = "1.12.0-unstable-2026-12-03";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-settings-daemon";
-    rev = "19b26d76abf26bb7c27dfc9ebb466498e93bc9ea";
-    hash = "sha256-o0LzFKYj9WbOwaiS4YjxG0Fb7iy5+bJ55fxzN30wVBY=";
+    rev = "04001befac77e4afd52e132f3e6e71c61e8dd327";
+    hash = "sha256-LZrK6HcXkkOm8TgCP+SOwX6LS3rZsXNba0wdddp5SG8=";
   };
 
   cargoHash = "sha256-RGrUAP1f5nOBAa67qZF+OPBFJOCHGJB5dFhNYcE7QFY=";
@@ -35,9 +37,11 @@ rustPlatform.buildRustPackage {
   buildInputs = [
     libinput
     libxkbcommon
+    aws-lc
     openssl
     pipewire
     udev
+    zstd
   ];
 
   env.GEOCLUE_AGENT = "${lib.getLib geoclue2-with-demo-agent}/libexec/geoclue-2.0/demos/agent";

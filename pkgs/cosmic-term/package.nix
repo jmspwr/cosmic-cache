@@ -9,6 +9,7 @@
   pkg-config,
   rustPlatform,
   stdenv,
+  zstd,
   nix-update-script,
 }:
 
@@ -35,6 +36,7 @@ rustPlatform.buildRustPackage rec {
     fontconfig
     freetype
     libinput
+    zstd
   ];
 
   dontUseJustBuild = true;

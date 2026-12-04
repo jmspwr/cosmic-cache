@@ -9,20 +9,22 @@
   gtk3,
   just,
   libinput,
+  oniguruma,
   pkg-config,
   stdenv,
+  zstd,
   nix-update-script,
 }:
 
 rustPlatform.buildRustPackage rec {
   pname = "cosmic-edit";
-  version = "1.12.0-unstable-2026-11-24";
+  version = "1.12.0-unstable-2026-12-03";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-edit";
-    rev = "a741508e8465b2aea6a5496b93b329f148487aed";
-    hash = "sha256-z5nkHFcJZS0Kug4mbF7faxQtKKiqhR30Qher1TJW6vI=";
+    rev = "a6024cacb5194fa020f8787d4cc7265afb9eab22";
+    hash = "sha256-KafZ5Z7BtDqBkjDqGTQfuzQORt8wQvjOBosx83rByDQ=";
   };
 
   cargoHash = "sha256-RuGN4dQfEj+CR4duXiD/JOMBOu8vJlORq7Ub2juYH80=";
@@ -38,6 +40,8 @@ rustPlatform.buildRustPackage rec {
     libinput
     fontconfig
     freetype
+    oniguruma
+    zstd
   ];
 
   dontUseJustBuild = true;

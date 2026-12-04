@@ -11,6 +11,7 @@
   pipewire,
   pkg-config,
   gst_all_1,
+  zstd,
   nix-update-script,
 }:
 
@@ -39,6 +40,7 @@ rustPlatform.buildRustPackage rec {
   buildInputs = [
     (if libgbm != null then libgbm else mesa)
     pipewire
+    zstd
   ];
   checkInputs = [ gst_all_1.gstreamer ];
 

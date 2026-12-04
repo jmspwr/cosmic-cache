@@ -13,18 +13,18 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-viewer";
-  version = "1.12.0-unstable-2026-12-02";
+  version = "1.12.0-unstable-2026-12-03";
 
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-viewer";
-    rev = "d18b4fd4c5161b66d66bbf55fbf0ecd16ce3c9ef";
-    hash = "sha256-uyTfYNuq6ZaE6m1xJV3wtd/H5p0PaPIty9UDTvGu2JA=";
+    rev = "ba6adb17fe3065018df21e38aa1fb6aafb8df287";
+    hash = "sha256-PjZuswamzgfEZ43FxadnoxTqmITn9RU7VfNhPFezhiE=";
   };
 
-  cargoHash = "sha256-/oHJEF5bOsxnEaCwRoyPV9jaS6hktzAuLMDCnYw2Hzo=";
+  cargoHash = "sha256-02R7FvxD0D/Brq5q72pguEszw1CcQxXrpB4C/dHWs2Y=";
 
   postPatch = ''
     substituteInPlace Cargo.toml \

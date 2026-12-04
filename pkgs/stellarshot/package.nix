@@ -5,6 +5,7 @@
   rustPlatform,
   just,
   stdenv,
+  zstd,
   nix-update-script,
 }:
 
@@ -25,6 +26,7 @@ rustPlatform.buildRustPackage {
     libcosmicAppHook
     just
   ];
+  buildInputs = [ zstd ];
 
   dontUseJustBuild = true;
   dontUseJustCheck = true;

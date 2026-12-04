@@ -3,6 +3,7 @@
   fetchFromGitHub,
   libcosmicAppHook,
   rustPlatform,
+  aws-lc,
   just,
   openssl,
   pkg-config,
@@ -12,16 +13,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-ext-tweaks";
-  version = "0.2.6-unstable-2026-11-22";
+  version = "0.2.6-unstable-2026-12-03";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "tweaks";
-    rev = "f9f2f13fb76983c10b898340a7687ceafb77c7a0";
-    hash = "sha256-jsuWjSvtYBdpfc0EANJwbEXaSz0m02qYrh0O6Hf9yVE=";
+    rev = "dcf900628a8e92fe2da1fdc93c89ba9669523cc0";
+    hash = "sha256-q68hgo5+lp1OwHE8K2VMRmmkK2hjvhuelN19q3QMkDg=";
   };
 
-  cargoHash = "sha256-0uL07BG+E2yxQPX9oquEcojHXQfQdp3JrykN0aeL8x8=";
+  cargoHash = "sha256-QycuwHYBX1GCZaWyblwxPpaz0Bamz8x0bvAJNPdNCBk=";
 
   nativeBuildInputs = [
     libcosmicAppHook
@@ -30,6 +31,7 @@ rustPlatform.buildRustPackage {
   ];
 
   buildInputs = [
+    aws-lc
     openssl
   ];
 

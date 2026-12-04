@@ -10,16 +10,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-ext-calculator";
-  version = "0.2.1-unstable-2026-10-20";
+  version = "0.2.1-unstable-2026-12-03";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "calculator";
-    rev = "65f1d40e768920de4836175246272a83bf2f3e13";
-    hash = "sha256-OrIWydiH2Kowvo2IVvwHHfJk0OZJgVGYMk6imMHF38U=";
+    rev = "ab2b241ec740aa69a5a1da759220496352150723";
+    hash = "sha256-zsmF49RzT9ZCd1DvgCLZORIuexYuCntHKySq0jAxhYQ=";
   };
 
-  cargoHash = "sha256-Za7grrpznLY80U05OH9PMQVrXaeEC+vQoP5gXOpSMyY=";
+  cargoHash = "sha256-aZiW0mK74PHukI7WHJXS8ypt77t2GFp+s71ZCEpnfts=";
 
   nativeBuildInputs = [
     libcosmicAppHook
