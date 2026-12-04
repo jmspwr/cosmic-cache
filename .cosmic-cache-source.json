@@ -24,7 +24,7 @@
     "pop-os/cosmic-reader": "34e36871d628cb35db7dcf89d6066593c2568382",
     "pop-os/cosmic-screenshot": "0c7eb5779d451fe1158593fdd165345ed5f411b6",
     "pop-os/cosmic-session": "3eaaa04844de1f5d8b1327471fd6fa8dd6cc3444",
-    "pop-os/cosmic-settings": "88c95c489321374cca41c218095f3376290384eb",
+    "pop-os/cosmic-settings": "b0410d05ff06ee51be4e21445a0749b0ad8411c1",
     "pop-os/cosmic-settings-daemon": "04001befac77e4afd52e132f3e6e71c61e8dd327",
     "pop-os/cosmic-sound-theme": "bf5335fe1af0cb3bee83e1ad2371410ee434658d",
     "pop-os/cosmic-store": "9a89876261fda1db95f9cf03b6d8f852efa8d0be",
@@ -35,7 +35,7 @@
     "pop-os/launcher": "4111617b7345134abe67332a7baa5ef12538f412",
     "pop-os/xdg-desktop-portal-cosmic": "e046d1f29669e24d76fa7042e88e91dca8cdb782"
   },
-  "generatedAt": "2026-12-04T07:54:23.363308+00:00",
+  "generatedAt": "2026-12-04T17:01:28.540920+00:00",
   "nixpkgs": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
   "packagingBase": "c995529ccb25c9127724d9f2004f0901663abbcd",
   "schema": 2,
