@@ -11,16 +11,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-panel";
-  version = "1.12.0-unstable-2026-11-24";
+  version = "1.12.0-unstable-2026-12-07";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-panel";
-    rev = "7e3dc12e50d80181b8f935a33e5896e3a76ec096";
-    hash = "sha256-dOoCSxd1rNvo1L2bmdtGsW+qzuJEqs60qwTR4znv0PY=";
+    rev = "5e11c9629f61dffadfa7882c154ae3c7da2f430d";
+    hash = "sha256-mMkuztcY/1fiMQPLdPmL6b0zznshSDH7janmhGlAEMs=";
   };
 
-  cargoHash = "sha256-zp2s8UIpeJI04r3q8TgmzwhInRq8EulU1Fr/XVWNvD0=";
+  cargoHash = "sha256-1wcSYvHPiAuAkj7iLONTeKdS+1OiQOETTysQjKOO/Ms=";
 
   nativeBuildInputs = [
     libcosmicAppHook
