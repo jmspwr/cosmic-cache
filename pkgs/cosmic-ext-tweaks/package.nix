@@ -13,16 +13,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-ext-tweaks";
-  version = "0.2.6-unstable-2026-12-03";
+  version = "0.2.7-unstable-2026-12-10";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "tweaks";
-    rev = "dcf900628a8e92fe2da1fdc93c89ba9669523cc0";
-    hash = "sha256-q68hgo5+lp1OwHE8K2VMRmmkK2hjvhuelN19q3QMkDg=";
+    rev = "308f025c224b2a7d18114be4dd1fcb20f0f15f87";
+    hash = "sha256-YPXrPNAjkH0q/NeelUPPq+mc7bv63RCXfM5AYYUks64=";
   };
 
-  cargoHash = "sha256-QycuwHYBX1GCZaWyblwxPpaz0Bamz8x0bvAJNPdNCBk=";
+  cargoHash = "sha256-klGWxH4bKjFOwYVr15+aWHdw575dPwOObVTJUx725Es=";
 
   nativeBuildInputs = [
     libcosmicAppHook

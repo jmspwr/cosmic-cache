@@ -23,8 +23,8 @@ rustPlatform.buildRustPackage {
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-applets";
-    rev = "d877256dee288a6bcbbf9aeda7e26d34093914bd";
-    hash = "sha256-bFxHiBb60tZBi+ZPgP8VLUVeFLBcE4QC68LpfSsrAJw=";
+    rev = "a4459afc6d25202c2ca2069b23545896198fa568";
+    hash = "sha256-gtka/cXKeyXlfQlB3C+brNPPT65TKYpKLdBn0OOQSyI=";
   };
 
   cargoHash = "sha256-V0ShWSIAyZH3SdbsWJqVuKbXqH7H4GJXsbl1GE7O3Dc=";

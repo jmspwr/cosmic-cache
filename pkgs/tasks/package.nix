@@ -13,16 +13,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "tasks";
-  version = "0.4.2-unstable-2026-12-03";
+  version = "0.4.3-unstable-2026-12-10";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "tasks";
-    rev = "8008c64dab18b6021df57b598eabe31e0309b506";
-    hash = "sha256-wIF8+V/EV+mTFFcIkeL8vSc4qMpjIInU+mnhgSy4xmk=";
+    rev = "f520b422a034094c5f0348fe44498c0749c971e8";
+    hash = "sha256-oveTKgALyB/igXnw3REA1BmRq5K6pF5nh5v2Gb+oNj8=";
   };
 
-  cargoHash = "sha256-uEqKTjDMaJJ2mqOG6jgEggkbCEKW+UHELDm6kQxgClw=";
+  cargoHash = "sha256-1ticLNUHsr+AvnT6AfO+uCDQNAxHB/ifL8C2/E+9wGA=";
 
   nativeBuildInputs = [
     libcosmicAppHook

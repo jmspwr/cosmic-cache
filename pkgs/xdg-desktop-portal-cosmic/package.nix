@@ -17,13 +17,13 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "xdg-desktop-portal-cosmic";
-  version = "1.12.0-unstable-2026-12-08";
+  version = "1.12.0-unstable-2026-12-09";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "xdg-desktop-portal-cosmic";
-    rev = "5f711dcbd9073484b937b88dbe1b4e9b5a3d8e2e";
-    hash = "sha256-VjhHNN3by/qOZkSrrUI/tlI31ojVI8VrooEgVGSFSNw=";
+    rev = "80e1e13bfa6c96463c3043ac6802a8a1d9ef5568";
+    hash = "sha256-ikJMnRdBUybsJQW3RSI/h5S+m18NRWpxdnvz864LFrI=";
   };
 
   cargoHash = "sha256-WaPa5at4IYjXa2ti4ni4kmbK8SCF59KOPsXz6RFLEJ4=";

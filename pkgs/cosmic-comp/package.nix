@@ -23,16 +23,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-comp";
-  version = "1.12.0-unstable-2026-12-08";
+  version = "1.12.0-unstable-2026-12-09";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-comp";
-    rev = "d61a1061319061354bc5819db2b326421fa9aa86";
-    hash = "sha256-yAwPFmhIgEQ0leeo6zlZCiBBJtgzbf5kUA6EO8FZrrc=";
+    rev = "f9c78854732b5fe03fdbc99ee2f0a3914674dac4";
+    hash = "sha256-sHCIxBFWxV1YOwB/LZurHTsZTthotMybPivNZj4Bbtc=";
   };
 
-  cargoHash = "sha256-oUhXIOjlEopa7a0YTa6dlyzRaCuUVz/5qO4k39Nc3cg=";
+  cargoHash = "sha256-qhZkQj2CV/BP/C5Ca6aOgk+DJ2fbP8m2lZ64jPvG6d8=";
 
   separateDebugInfo = true;
 
