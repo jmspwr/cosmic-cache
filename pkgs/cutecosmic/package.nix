@@ -12,20 +12,20 @@
 
 stdenv.mkDerivation (self: {
   pname = "cutecosmic";
-  version = "0.2.0-unstable-2026-11-25";
+  version = "0.2.0-unstable-2026-12-11";
 
   src = fetchFromGitHub {
     owner = "IgKh";
     repo = "cutecosmic";
-    rev = "9daf8c5837de3def0165c454d245f95548f5b72a";
-    hash = "sha256-pwIws59kJa6TAByY9PKKdqJAH1AagTJgngdV6Bdh2/E=";
+    rev = "3453ebabf89f6e3e869a7ab546643958ac09032b";
+    hash = "sha256-p991ZnzkMo5Ud9znck8VnUjyJiBzaS2XEbzbCCfOmAE=";
   };
 
   cargoDeps = rustPlatform.fetchCargoVendor {
     inherit (self) src;
     name = self.pname;
     sourceRoot = "${self.src.name}/bindings";
-    hash = "sha256-y1g4ixdBYapMRSRgf40jI/uyI3E104ba5s8+JEeuacI=";
+    hash = "sha256-LPTaV77w6M/FdwbahVFSrBuSCIXWvDN9Fzpc6QZlCHs=";
   };
 
   cargoRoot = "bindings";

@@ -1,11 +1,11 @@
 {
   "added": [],
   "components": {
-    "IgKh/cutecosmic": "9daf8c5837de3def0165c454d245f95548f5b72a",
+    "IgKh/cutecosmic": "3453ebabf89f6e3e869a7ab546643958ac09032b",
     "pop-os/cosmic-applets": "a4459afc6d25202c2ca2069b23545896198fa568",
     "pop-os/cosmic-applibrary": "dec4bd678f8cd2c2eb7458c0ae07d876d9fabedf",
     "pop-os/cosmic-bg": "54c39c4f387b1bdc3aecd75071342026b7d8aef3",
-    "pop-os/cosmic-comp": "b9f5100811a85276c185a78e47d1a31c59e2c4ed",
+    "pop-os/cosmic-comp": "5035d8af552ab11cf10c5366ef327a2f4256853c",
     "pop-os/cosmic-edit": "f1113c0bfd24d8333b618d58363fc947907d732d",
     "pop-os/cosmic-files": "6f249f97ed7fb4931ab21d3da51dc61c1188e024",
     "pop-os/cosmic-greeter": "29792d8e4d12c379ddab2015eec36b9f984020df",
@@ -24,7 +24,7 @@
     "pop-os/cosmic-reader": "34e36871d628cb35db7dcf89d6066593c2568382",
     "pop-os/cosmic-screenshot": "0c7eb5779d451fe1158593fdd165345ed5f411b6",
     "pop-os/cosmic-session": "3b7be8f6dfc6c7681a865b922eb42f7301af9464",
-    "pop-os/cosmic-settings": "f6b780dbf6933557050006c71cae0777cef74b2f",
+    "pop-os/cosmic-settings": "8ae4259182df322271f9f04f4ea5723ec084c0b7",
     "pop-os/cosmic-settings-daemon": "ce59aedbff6b427094cfee094d9baaf76263967a",
     "pop-os/cosmic-sound-theme": "bf5335fe1af0cb3bee83e1ad2371410ee434658d",
     "pop-os/cosmic-store": "56e90248743c739cf27af9a83f0e8ee1e6ce3fd1",
@@ -33,10 +33,10 @@
     "pop-os/cosmic-wallpapers": "b68c1ef728573d83c6dec2f5666e24e313a00156",
     "pop-os/cosmic-workspaces-epoch": "a3549f5465c85353f969403780d90daccb8564e7",
     "pop-os/launcher": "4111617b7345134abe67332a7baa5ef12538f412",
-    "pop-os/xdg-desktop-portal-cosmic": "80e1e13bfa6c96463c3043ac6802a8a1d9ef5568"
+    "pop-os/xdg-desktop-portal-cosmic": "23c4aacda794dfa85c588b8df650c4f8d8822af7"
   },
-  "generatedAt": "2026-12-11T03:27:07.752571+00:00",
-  "nixpkgs": "f13cc2263db2091fb4650f8029eb334455cbde33",
+  "generatedAt": "2026-12-11T20:54:13.024752+00:00",
+  "nixpkgs": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
   "packagingBase": "c995529ccb25c9127724d9f2004f0901663abbcd",
   "schema": 2,
   "suite": [
