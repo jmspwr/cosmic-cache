@@ -17,13 +17,13 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "cosmic-greeter";
-  version = "1.12.0-unstable-2026-12-04";
+  version = "1.12.0-unstable-2026-12-14";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-greeter";
-    rev = "29792d8e4d12c379ddab2015eec36b9f984020df";
-    hash = "sha256-FzTqQKBKCAvglahxIQ2tWJC1FD7UUm/5Gce5j59AoWc=";
+    rev = "66f75ff2a0af2d1a755cda6499f8dc4676444f7b";
+    hash = "sha256-mReSFq6MZ1wlhDaqw1C2r+7q+yH1ZLuJB9zJ0tAb9m0=";
   };
 
   cargoHash = "sha256-9lUNYauye672CfMqfFcneFUaDoJVPlQEZmTlkTdSqKM=";
