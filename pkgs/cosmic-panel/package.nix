@@ -11,13 +11,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-panel";
-  version = "1.12.0-unstable-2026-12-10";
+  version = "1.12.0-unstable-2026-12-15";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-panel";
-    rev = "682cd41ba7f586659356de61cd608641a9892e98";
-    hash = "sha256-QknsyoTyPhdp8z3vbdAJtR1jexKk5tEKbRW6DbV/wHA=";
+    rev = "2c07a1af343e4da7d449fdae94af3695dc136afc";
+    hash = "sha256-IS/Kru3s2h8H5c2wOxc8xS1rpgDH84ifQLLtuTMBLWw=";
   };
 
   cargoHash = "sha256-1wcSYvHPiAuAkj7iLONTeKdS+1OiQOETTysQjKOO/Ms=";

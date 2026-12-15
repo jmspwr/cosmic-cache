@@ -13,13 +13,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-osd";
-  version = "1.12.0-unstable-2026-11-30";
+  version = "1.12.0-unstable-2026-12-14";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-osd";
-    rev = "8bd82f0ed66768fb0ccbef23073c3d893dde8ba4";
-    hash = "sha256-mq3RODgqOqDVxsr6XmZg7vdxnUeNYbZKSfB8rVAZHSk=";
+    rev = "064fdcecedcbdca7a62f17db405c7df5fd283a92";
+    hash = "sha256-9hD0G6iRoWOsZC5bJgEjZKrSk+ghsAVQreC4qpLOYo0=";
   };
 
   cargoHash = "sha256-cfj2RPocm+i2J35Pt2dfGil2n7E0eG6Ln0s9Jj9ZqNA=";
