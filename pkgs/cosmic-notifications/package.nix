@@ -11,13 +11,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-notifications";
-  version = "1.12.0-unstable-2026-12-09";
+  version = "1.12.0-unstable-2026-12-15";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-notifications";
-    rev = "101e9baa9249dceb61f2bbfd38060d64fbe69685";
-    hash = "sha256-T7PSmjKK0j5TH+uYp+mxg4hudKBNPr4Avl1MUnBNH9c=";
+    rev = "e96d61bbc50658816b6cf8a161ee2de15ba32634";
+    hash = "sha256-EZfH5JFWXv+PhLafIuWS8unR77M4abe1SQZ/DGp+dVY=";
   };
 
   cargoHash = "sha256-SQnaDPjOcyfGyB8U21TUvSUjv9feq3WbnxGdsDfH9V0=";

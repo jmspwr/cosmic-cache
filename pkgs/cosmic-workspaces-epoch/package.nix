@@ -13,13 +13,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-workspaces-epoch";
-  version = "1.12.0-unstable-2026-12-02";
+  version = "1.12.0-unstable-2026-12-15";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-workspaces-epoch";
-    rev = "a3549f5465c85353f969403780d90daccb8564e7";
-    hash = "sha256-IpUSg7te2NgharXUgy+mJlU6p0RU2qjm9+vK7ZmZsSo=";
+    rev = "2d649141055844da53d8f76fe82b5bdf44b4517f";
+    hash = "sha256-z9kYD8XDdJSmF32qfMihT1HYjc86oD2SOox6zZbgPm4=";
   };
 
   cargoHash = "sha256-U/Fl1Hg1fKIXB8wooaMG6dbXauwjzZ7twvGOIraA6BU=";
