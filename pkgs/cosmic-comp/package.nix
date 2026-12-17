@@ -28,8 +28,8 @@ rustPlatform.buildRustPackage {
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-comp";
-    rev = "322de6785c59fb220201951d2263d1a353f0b38c";
-    hash = "sha256-10Jlz3g5H6furZDJVS9hFTYEqMu0ghMAfrVuQwZIVw0=";
+    rev = "d779265740fe91e43d2d6f8330429f0c4da88e53";
+    hash = "sha256-hvfzXEidv1Rt73lMuLC+HedA1RzW+LUAUo8HbJH0Cmw=";
   };
 
   cargoHash = "sha256-G3+PL2H+An2MKC4BIXiPE/MaKl+jUwsc1FBmYG3ORiA=";
