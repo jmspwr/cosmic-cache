@@ -35,11 +35,11 @@ rustPlatform.buildRustPackage {
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-settings";
-    rev = "4fe6504396cbece010a4c6f5d40f6f7c54aa7fe8";
-    hash = "sha256-st1jQMaXbBrr5scSXL9f1fZmgSFHE/WJ/Qglidryewc=";
+    rev = "43822e891b4e9479ae1af05933f4b6744b97cf6e";
+    hash = "sha256-tLecJLRrsDk3X6oausRaUVfrfQysOjvcZ09ZYvPdVIs=";
   };
 
-  cargoHash = "sha256-Hq7+0ahmnYWSG0768f9wGGSfV8DXVAhb8EeUEmBEVBg=";
+  cargoHash = "sha256-ZyF8E6FTu4yrk4caPPVGnKp0EkzvmsuApzwJNxm1d0c=";
 
   nativeBuildInputs = [
     libcosmicAppHook'
