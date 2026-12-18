@@ -11,13 +11,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-monitor";
-  version = "1.12.0-unstable-2026-12-15";
+  version = "1.12.0-unstable-2026-12-17";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-monitor";
-    rev = "5e18f2fac8fb9a9ff47cf4a4bad4a5cda28bb574";
-    hash = "sha256-TI+4ObRQVjiRsJLLFKRCpSSnxpyhbXt3Eb8uiULQZ/0=";
+    rev = "b160b2847d92929a8fdfc687f32c75f175c8a21f";
+    hash = "sha256-ERvWXjSfOf/kdwuFMF/bMzDkyg+UMs9jsOni/oCGn+Y=";
   };
 
   cargoHash = "sha256-GWhdCFlwDc5NOQWHYfDZjH/WQKlmUEgli4xbb+BKTAs=";

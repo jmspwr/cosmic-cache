@@ -15,13 +15,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-player";
-  version = "1.12.0-unstable-2026-12-15";
+  version = "1.12.0-unstable-2026-12-17";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-player";
-    rev = "5f699c943cfe350cf66a730854e435dd41cd42f2";
-    hash = "sha256-bqZrAPi1LJZXfkV/3jYwbOkfXf4AK5rdRtym9UNodC8=";
+    rev = "ee12b3299d97ae79f1437be561ad9d5cc1401f3d";
+    hash = "sha256-RtfISmyhcWaQNjbVykS11MGpWpzDkNSnTH+A9Jhe6gA=";
   };
 
   cargoHash = "sha256-9mU2l53lNGnjUvJhsAsPifl9w3zKgzjSqmwVwmS7Gc8=";
