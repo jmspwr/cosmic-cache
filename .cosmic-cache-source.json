@@ -5,7 +5,7 @@
     "pop-os/cosmic-applets": "645a6341f90ae436ddf106ae16a532bc07a20442",
     "pop-os/cosmic-applibrary": "dec4bd678f8cd2c2eb7458c0ae07d876d9fabedf",
     "pop-os/cosmic-bg": "a07580fbefd8cba5a00136339df06e96189d0fe2",
-    "pop-os/cosmic-comp": "c907151978994d241b975a232fd6f76dd94acd79",
+    "pop-os/cosmic-comp": "db026f66ecedc33bc78d8bc04b7fbd7616778039",
     "pop-os/cosmic-edit": "6af05023c17178c96834ec05dd286329100a4f45",
     "pop-os/cosmic-files": "6f249f97ed7fb4931ab21d3da51dc61c1188e024",
     "pop-os/cosmic-greeter": "355fa9047a2cc5300a4addf2e76c5803d54a2cc2",
@@ -35,7 +35,7 @@
     "pop-os/launcher": "4111617b7345134abe67332a7baa5ef12538f412",
     "pop-os/xdg-desktop-portal-cosmic": "23c4aacda794dfa85c588b8df650c4f8d8822af7"
   },
-  "generatedAt": "2026-12-18T23:57:15.095381+00:00",
+  "generatedAt": "2026-12-21T15:04:40.472255+00:00",
   "nixpkgs": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
   "packagingBase": "c995529ccb25c9127724d9f2004f0901663abbcd",
   "schema": 2,
