@@ -13,13 +13,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-files";
-  version = "1.12.0-unstable-2026-12-09";
+  version = "1.12.0-unstable-2026-12-22";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-files";
-    rev = "6f249f97ed7fb4931ab21d3da51dc61c1188e024";
-    hash = "sha256-Tvr2cYGXYbnSGRfUbWZdv7LPBnJVtukt2SymS8RPzMI=";
+    rev = "77c026b39c1a4107efcb4465663e03b21a6f136d";
+    hash = "sha256-3mUxJ73B6Z1qN8JV5SYe9uQr/j30Ap/f7rmvOG14pio=";
   };
 
   cargoHash = "sha256-YcHPICpDgSKnKRmrteYZviCExBxuumkSgAV4/fGs6tU=";

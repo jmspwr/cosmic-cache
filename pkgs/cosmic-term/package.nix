@@ -15,13 +15,13 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "cosmic-term";
-  version = "1.12.0-unstable-2026-12-17";
+  version = "1.12.0-unstable-2026-12-22";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-term";
-    rev = "82c36f04fb0c6f1121947234a0682dab4ee7dd16";
-    hash = "sha256-S7faEGHs90pvKPAM5IgFMTITl2LlOSwr+511C1irVaY=";
+    rev = "d40b703ae4772c4f3a1a1773574259bd9b1551ca";
+    hash = "sha256-s8qFluBjE8ByJpotXSn2481tfhkyaoqA78oDBJl4zpQ=";
   };
 
   cargoHash = "sha256-U1LgGekPobZc4YRam12kUAg0GBXVESME377OFk4+gSQ=";

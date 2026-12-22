@@ -18,13 +18,13 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "cosmic-edit";
-  version = "1.12.0-unstable-2026-12-12";
+  version = "1.12.0-unstable-2026-12-22";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-edit";
-    rev = "6af05023c17178c96834ec05dd286329100a4f45";
-    hash = "sha256-6KlYUZTWAoL8q4J5PyclkG9JeyyZloOIrie62xZg5Uw=";
+    rev = "c551f20f5092ff72b0129b1089b8c3606816ca7b";
+    hash = "sha256-iGSRrnT5dZwzF0VwVVqSbr4o609vE0vmYj361/adNMw=";
   };
 
   cargoHash = "sha256-gpVhcC9wPjGtCCSNgLioI2YCu6n9L0yNG3x9c620Swg=";

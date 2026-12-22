@@ -14,13 +14,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-initial-setup";
-  version = "1.12.0-unstable-2026-11-24";
+  version = "1.12.0-unstable-2026-12-22";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-initial-setup";
-    rev = "edf9290b601d0ebcf432cb858479309246221a1f";
-    hash = "sha256-OLannXvC8n7Dom5WBWY4b1UAgC3RcBXtG5ScPYz9B+c=";
+    rev = "b9af6e5e480b9ac3882e011d8969b9f83c103ce7";
+    hash = "sha256-VvKk/k6/YT9prGarNKjNdHZ3VnhElx4U1w6FQOoG+VY=";
   };
 
   cargoHash = "sha256-4Vl360Gzz34uE9nqIknjW/5y1YdCp6zndvxtVrqtLa0=";
