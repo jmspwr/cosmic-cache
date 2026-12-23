@@ -12,7 +12,7 @@
     "pop-os/cosmic-icons": "f1a282a0822aed1f0083dd2ab2e6c65bd5b401eb",
     "pop-os/cosmic-idle": "63a1605b0d7027e88e82402623ee0373106bf806",
     "pop-os/cosmic-initial-setup": "b9af6e5e480b9ac3882e011d8969b9f83c103ce7",
-    "pop-os/cosmic-launcher": "778f8945de7ed348c27f46ce640a3ecb28de993a",
+    "pop-os/cosmic-launcher": "392a9b94c9a7f712e8266a43e9839eed194b550b",
     "pop-os/cosmic-monitor": "e2142e5c4f085a6bc9d54c9e5ed066a1656c97f3",
     "pop-os/cosmic-notifications": "e96d61bbc50658816b6cf8a161ee2de15ba32634",
     "pop-os/cosmic-osd": "c8d86ac913c2361b7a59576da3766ff61e1cc719",
@@ -35,7 +35,7 @@
     "pop-os/launcher": "4111617b7345134abe67332a7baa5ef12538f412",
     "pop-os/xdg-desktop-portal-cosmic": "d48ec8b54c8006dcdb49500843862bd9758557da"
   },
-  "generatedAt": "2026-12-23T00:34:07.476101+00:00",
+  "generatedAt": "2026-12-23T07:22:01.193261+00:00",
   "nixpkgs": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
   "packagingBase": "c995529ccb25c9127724d9f2004f0901663abbcd",
   "schema": 2,
