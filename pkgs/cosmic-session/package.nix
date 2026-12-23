@@ -14,16 +14,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-session";
-  version = "1.12.0-unstable-2026-12-07";
+  version = "1.12.0-unstable-2026-12-23";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-session";
-    rev = "3b7be8f6dfc6c7681a865b922eb42f7301af9464";
-    hash = "sha256-mkWOAw98g5aqa6Tfpq017KcJ62XpkTo/5WadiSHNRcU=";
+    rev = "c59ef03e00cde886a8c692d535d61f97298fd771";
+    hash = "sha256-Yv1BW8a3iQsbcnOXWwBfHrWr/PTrndutXMah/4gVQyY=";
   };
 
-  cargoHash = "sha256-vPvH/tl93ZvQcP5jfTXoLoj6sCcUmHw6wZn17m4eWMQ=";
+  cargoHash = "sha256-qVIOaUf2ZuE8xJ+xNEWeP9iifzWbDerlEvtqW5FZVwU=";
 
   patches = [
     (replaceVars ./hardcode-cutecosmic-plugin-path.patch {
