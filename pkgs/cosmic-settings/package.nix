@@ -35,8 +35,8 @@ rustPlatform.buildRustPackage {
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-settings";
-    rev = "93fdf5eda81431454493b9d739d5266bca89b6ee";
-    hash = "sha256-35XoU+twOBSjbExVPMy8Pt2Mi9bX9Z7MVuaCq35mkgk=";
+    rev = "455d8b67e0069d61c48334923652e7b87f4aa2dc";
+    hash = "sha256-r6ze68uO5s+t/qe7/f5ynnhwpDtTnLyV4S/XwaE9nbc=";
   };
 
   cargoHash = "sha256-ZyF8E6FTu4yrk4caPPVGnKp0EkzvmsuApzwJNxm1d0c=";
