@@ -35,8 +35,8 @@
     "pop-os/launcher": "4111617b7345134abe67332a7baa5ef12538f412",
     "pop-os/xdg-desktop-portal-cosmic": "d48ec8b54c8006dcdb49500843862bd9758557da"
   },
-  "generatedAt": "2026-12-24T17:50:54.182946+00:00",
-  "nixpkgs": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "generatedAt": "2026-12-25T10:28:03.905038+00:00",
+  "nixpkgs": "cdaea047fcab9e534ffff5011e32872ec500665d",
   "packagingBase": "c995529ccb25c9127724d9f2004f0901663abbcd",
   "schema": 2,
   "suite": [
