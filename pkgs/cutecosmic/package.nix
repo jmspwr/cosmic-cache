@@ -12,13 +12,13 @@
 
 stdenv.mkDerivation (self: {
   pname = "cutecosmic";
-  version = "0.2.0-unstable-2026-12-11";
+  version = "0.2.0-unstable-2026-12-26";
 
   src = fetchFromGitHub {
     owner = "IgKh";
     repo = "cutecosmic";
-    rev = "3453ebabf89f6e3e869a7ab546643958ac09032b";
-    hash = "sha256-p991ZnzkMo5Ud9znck8VnUjyJiBzaS2XEbzbCCfOmAE=";
+    rev = "c4eb4d837a70b9bfec35c7cccccd9497a4f53fe3";
+    hash = "sha256-bgn5E/LbMVWGZuCpxTaNXCX5odIFd5eS5RbsJhei+MI=";
   };
 
   cargoDeps = rustPlatform.fetchCargoVendor {

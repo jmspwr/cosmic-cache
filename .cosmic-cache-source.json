@@ -1,7 +1,7 @@
 {
   "added": [],
   "components": {
-    "IgKh/cutecosmic": "3453ebabf89f6e3e869a7ab546643958ac09032b",
+    "IgKh/cutecosmic": "c4eb4d837a70b9bfec35c7cccccd9497a4f53fe3",
     "pop-os/cosmic-applets": "a01d2a8d077ddfa193536ca9f5ea2cbd909ad22d",
     "pop-os/cosmic-applibrary": "0acfd67648537692d325078573900d6367d84ffe",
     "pop-os/cosmic-bg": "33a36235b7ac7974cc28c64c38ab85b17df6aba7",
@@ -35,7 +35,7 @@
     "pop-os/launcher": "4111617b7345134abe67332a7baa5ef12538f412",
     "pop-os/xdg-desktop-portal-cosmic": "d48ec8b54c8006dcdb49500843862bd9758557da"
   },
-  "generatedAt": "2026-12-25T10:28:03.905038+00:00",
+  "generatedAt": "2026-12-26T16:27:46.042800+00:00",
   "nixpkgs": "cdaea047fcab9e534ffff5011e32872ec500665d",
   "packagingBase": "c995529ccb25c9127724d9f2004f0901663abbcd",
   "schema": 2,
