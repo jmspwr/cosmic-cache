@@ -14,13 +14,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-session";
-  version = "1.12.0-unstable-2026-12-23";
+  version = "1.12.0-unstable-2026-12-29";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-session";
-    rev = "c59ef03e00cde886a8c692d535d61f97298fd771";
-    hash = "sha256-Yv1BW8a3iQsbcnOXWwBfHrWr/PTrndutXMah/4gVQyY=";
+    rev = "e018bf44addbcd7c38626b863029d716db1a3855";
+    hash = "sha256-vMWscf/ASkOhjWGu9Ror22bDbMJUXhnOhsxtKP7coo8=";
   };
 
   cargoHash = "sha256-qVIOaUf2ZuE8xJ+xNEWeP9iifzWbDerlEvtqW5FZVwU=";
