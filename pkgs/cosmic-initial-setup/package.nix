@@ -14,16 +14,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-initial-setup";
-  version = "1.12.0-unstable-2026-12-22";
+  version = "1.12.0-unstable-2026-12-28";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-initial-setup";
-    rev = "b9af6e5e480b9ac3882e011d8969b9f83c103ce7";
-    hash = "sha256-VvKk/k6/YT9prGarNKjNdHZ3VnhElx4U1w6FQOoG+VY=";
+    rev = "f3d8279cf829f5541f54e54e7f8323861e81217f";
+    hash = "sha256-x/kWAvrxju8U+JLO5kJslO3wEKRuGIuqvSOJxb13ip0=";
   };
 
-  cargoHash = "sha256-4Vl360Gzz34uE9nqIknjW/5y1YdCp6zndvxtVrqtLa0=";
+  cargoHash = "sha256-utiDMMHqo7ubvUjc71EIokaUnaeCtbYcQCGI9/lN0SM=";
 
   buildFeatures = [ "nixos" ];
 

@@ -13,13 +13,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-bg";
-  version = "1.12.0-unstable-2026-12-23";
+  version = "1.12.0-unstable-2026-12-28";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-bg";
-    rev = "33a36235b7ac7974cc28c64c38ab85b17df6aba7";
-    hash = "sha256-cUc3AwFJfDYovy1JdJdHWCZb8vQLAyCSnoAeG/alawM=";
+    rev = "655bed0fe6f24a4f1344c68c5c45e796767cf38e";
+    hash = "sha256-DI0DzUZqJe4t9CIRG7GiCN1XL7Ll1xT7oCbWM0aViJM=";
   };
 
   cargoHash = "sha256-ZMuBFfNzzj4Tr+MBxQ+mBU0VGi3NdJ+o2RlmW3yrGXo=";
