@@ -11,16 +11,16 @@
 
 rustPlatform.buildRustPackage (self: {
   pname = "cosmic-ext-applet-clipboard-manager";
-  version = "0.1.0-unstable-2026-12-29";
+  version = "0.1.0-unstable-2026-12-30";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "clipboard-manager";
-    rev = "4f86ac2ef8e7f5394a1fbdd627c29098d9967b16";
-    hash = "sha256-ILdxodLBr0TD9oqLXUfeiNcAwrmvJbBb+0JP7O5r3l0=";
+    rev = "512e33bab92c67f7dc1540c0ad83dba3086f2a31";
+    hash = "sha256-8k73ZL2JjcPO9iLl/CFpt26lboHGCtUpLoV6aULS570=";
   };
 
-  cargoHash = "sha256-ABo4fAtFCaIyNukOUZqHpBhR0fANkb/h7lz755LyRpA=";
+  cargoHash = "sha256-HeKTC/2+cGth+3u2l7g4JEzQP6v9aeMqfPPZBmRlugg=";
 
   nativeBuildInputs = [
     libcosmicAppHook
