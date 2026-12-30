@@ -7,13 +7,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-ext-ctl";
-  version = "1.6.0-unstable-2026-10-14";
+  version = "1.6.0-unstable-2026-12-30";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "cosmic-ctl";
-    rev = "6d1e5b0d2e9474e036c85f451253e5384f3dd0cd";
-    hash = "sha256-v3lNcXvSbTtCCosPD0z5ubksrBF9b0ATWfmLfF6MzvI=";
+    rev = "77544bed3320f8dd43241e0c023a8c6868785d80";
+    hash = "sha256-oZYiku4FmvepexB+shfUkPxPkiYcpO9zINyTe47dHlg=";
   };
 
   cargoHash = "sha256-lRBkcn4Vy7XGRpymT3KCeHWwR3hXK5LxTDZB+Kiuk7E=";
