@@ -7,16 +7,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-ext-ctl";
-  version = "1.6.0-unstable-2026-12-30";
+  version = "1.6.1-unstable-2026-12-30";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "cosmic-ctl";
-    rev = "77544bed3320f8dd43241e0c023a8c6868785d80";
-    hash = "sha256-oZYiku4FmvepexB+shfUkPxPkiYcpO9zINyTe47dHlg=";
+    rev = "976ea143033625021f26a0ccec2000b508b23424";
+    hash = "sha256-Gx3SuB6NNcQ26ndcUq41ghmzfAfHrdmkOSkWdniBHBc=";
   };
 
-  cargoHash = "sha256-lRBkcn4Vy7XGRpymT3KCeHWwR3hXK5LxTDZB+Kiuk7E=";
+  cargoHash = "sha256-7d8bwBZdk11iPEx4L13IKbcueY8Pt0xMmpsj8f83aRE=";
 
   passthru.updateScript = nix-update-script { };
 

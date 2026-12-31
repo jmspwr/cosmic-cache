@@ -11,13 +11,13 @@
 
 rustPlatform.buildRustPackage (self: {
   pname = "cosmic-ext-applet-clipboard-manager";
-  version = "0.1.0-unstable-2026-12-30";
+  version = "0.1.0-unstable-2026-12-31";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "clipboard-manager";
-    rev = "512e33bab92c67f7dc1540c0ad83dba3086f2a31";
-    hash = "sha256-8k73ZL2JjcPO9iLl/CFpt26lboHGCtUpLoV6aULS570=";
+    rev = "507ac052bf9989f22224dadf735c3efaf045439f";
+    hash = "sha256-EOIF1mE9Hf3NBb5eAS2hAe+WlO6KmSAkSKZ8IOCy/fc=";
   };
 
   cargoHash = "sha256-HeKTC/2+cGth+3u2l7g4JEzQP6v9aeMqfPPZBmRlugg=";

@@ -15,13 +15,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "pop-launcher";
-  version = "epoch-1.12.0-unstable-2026-11-06";
+  version = "epoch-1.12.0-unstable-2026-12-31";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "launcher";
-    rev = "4111617b7345134abe67332a7baa5ef12538f412";
-    hash = "sha256-x1QhMVlVvGA+S4LVlk0rPYSUcXV5w3DHGu3nzFaFnfA=";
+    rev = "f3cb6b6282efba6c8979b735bdf189fb271dccca";
+    hash = "sha256-4RhB9U2dJLOcHreShbDMb9g1BfCEYACpq904HFgwAIA=";
   };
 
   cargoHash = "sha256-hNDmj31bjdz1UgUiyEzyg1yr8zVwTqtJKDEzh30I3zw=";
